@@ -77,6 +77,8 @@ ignore = [
     { id = "RUSTSEC-2023-0071", reason = "Updating only this package does not work at the moment, only affects internal database traffic." },
     { id = "RUSTSEC-2026-0173", reason = "Nothing we can do about it now." },
     { id = "RUSTSEC-2026-0258", reason = "Updating only this package does not work at the moment, low severity anyway." },
+    { id = "RUSTSEC-2026-0543", reason = "Nothing we can do about it now."},
+    { id = "RUSTSEC-2026-0594", reason = "Even the most recent actix-web requires this version." },
 ]
 # If this is true, then cargo deny will use the git executable to fetch advisory database.
 # If this is false, then it uses a built-in git library.
