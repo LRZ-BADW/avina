@@ -67,7 +67,7 @@ async fn e2e_lib_master_user_cannot_get_user_budget_over_for_all() {
     assert!(request.is_err());
     assert_eq!(
         request.unwrap_err().to_string(),
-        format!("Admin privileges required")
+        "Admin privileges required".to_string()
     );
 }
 

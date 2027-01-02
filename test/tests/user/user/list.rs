@@ -75,11 +75,11 @@ async fn e2e_lib_normal_user_cannot_use_user_list_filters() {
     assert!(list2.is_err());
     assert_eq!(
         list1.unwrap_err().to_string(),
-        format!("Admin privileges required")
+        "Admin privileges required".to_string()
     );
     assert_eq!(
         list2.unwrap_err().to_string(),
-        format!("Resource not found",)
+        "Resource not found".to_string()
     );
 }
 

@@ -69,7 +69,10 @@ async fn e2e_lib_user_cannot_get_other_project() {
     // assert
     assert!(get.is_err());
     // TODO: can be also check the HTTP status code?
-    assert_eq!(get.unwrap_err().to_string(), format!("Resource not found"));
+    assert_eq!(
+        get.unwrap_err().to_string(),
+        "Resource not found".to_string()
+    );
 }
 
 #[tokio::test]

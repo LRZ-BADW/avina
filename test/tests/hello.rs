@@ -67,7 +67,7 @@ async fn e2e_lib_hello_admin_denies_access_to_normal_user() {
     assert!(hello.is_err());
     assert_eq!(
         hello.unwrap_err().to_string(),
-        format!("Admin privileges required")
+        "Admin privileges required".to_string()
     );
 }
 

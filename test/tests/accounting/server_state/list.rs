@@ -156,7 +156,7 @@ async fn e2e_lib_normal_user_cannot_use_other_server_state_list_filters() {
     assert!(server_states_2.is_err());
     assert_eq!(
         server_states_1.unwrap_err().to_string(),
-        format!("Admin privileges required")
+        "Admin privileges required".to_string()
     );
     assert_eq!(
         server_states_2.unwrap_err().to_string(),
@@ -205,7 +205,7 @@ async fn e2e_lib_master_user_cannot_use_other_server_state_all_filter() {
     assert!(list.is_err());
     assert_eq!(
         list.unwrap_err().to_string(),
-        format!("Admin privileges required")
+        "Admin privileges required".to_string()
     );
 }
 

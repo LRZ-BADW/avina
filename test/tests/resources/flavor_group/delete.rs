@@ -39,7 +39,7 @@ async fn e2e_lib_flavor_group_delete_denies_access_to_normal_user() {
     assert!(delete.is_err());
     assert_eq!(
         delete.unwrap_err().to_string(),
-        format!("Admin privileges required")
+        "Admin privileges required".to_string()
     );
 }
 
@@ -79,7 +79,7 @@ async fn e2e_lib_flavor_group_delete_denies_access_to_master_user() {
     assert!(delete.is_err());
     assert_eq!(
         delete.unwrap_err().to_string(),
-        format!("Admin privileges required")
+        "Admin privileges required".to_string()
     );
 }
 

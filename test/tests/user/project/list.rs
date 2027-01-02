@@ -63,7 +63,7 @@ async fn e2e_lib_project_list_all_denies_access_to_normal_user() {
     assert!(list.is_err());
     assert_eq!(
         list.unwrap_err().to_string(),
-        format!("Admin privileges required")
+        "Admin privileges required".to_string()
     );
 }
 
@@ -101,7 +101,7 @@ async fn e2e_lib_project_list_by_user_class_denies_access_to_normal_user() {
     assert!(list.is_err());
     assert_eq!(
         list.unwrap_err().to_string(),
-        format!("Admin privileges required")
+        "Admin privileges required".to_string()
     );
 }
 

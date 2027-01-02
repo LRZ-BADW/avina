@@ -36,7 +36,7 @@ async fn e2e_lib_project_delete_denies_access_to_normal_user() {
     assert!(delete.is_err());
     assert_eq!(
         delete.unwrap_err().to_string(),
-        format!("Admin privileges required")
+        "Admin privileges required".to_string()
     );
 }
 
@@ -72,7 +72,7 @@ async fn e2e_lib_project_delete_denies_access_to_master_user() {
     assert!(delete.is_err());
     assert_eq!(
         delete.unwrap_err().to_string(),
-        format!("Admin privileges required")
+        "Admin privileges required".to_string()
     );
 }
 
@@ -129,7 +129,10 @@ async fn e2e_lib_project_create_get_delete_get_works() {
     // act and assert 4 - get
     let get = client.project.get(created.id).await;
     assert!(get.is_err());
-    assert_eq!(get.unwrap_err().to_string(), format!("Resource not found"));
+    assert_eq!(
+        get.unwrap_err().to_string(),
+        "Resource not found".to_string()
+    );
 }
 
 // TODO: test what happens when deleting non-empty project
