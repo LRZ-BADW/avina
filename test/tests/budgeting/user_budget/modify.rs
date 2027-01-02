@@ -164,7 +164,7 @@ async fn e2e_lib_admin_cannot_modify_user_budget() {
         .expect("Failed to setup test user budget");
 
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -258,7 +258,7 @@ async fn e2e_lib_admin_can_force_modify_user_budget() {
         .expect("Failed to setup test user budget");
 
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -321,7 +321,7 @@ async fn e2e_lib_master_user_cannot_force_modify_user_budget() {
         .expect("Failed to setup test user budget");
 
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -374,7 +374,7 @@ async fn e2e_lib_normal_user_cannot_force_modify_user_budget() {
         .expect("Failed to setup test user budget");
 
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -427,7 +427,7 @@ async fn e2e_lib_master_user_cannot_modify_other_project_user_budget() {
         .expect("Failed to setup test user budget");
 
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -476,7 +476,7 @@ async fn e2e_lib_master_user_can_modify_project_user_budget() {
         .expect("Failed to setup test user budget");
 
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,

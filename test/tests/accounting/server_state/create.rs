@@ -28,7 +28,7 @@ async fn e2e_lib_server_state_create_denies_access_to_normal_user() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -82,7 +82,7 @@ async fn e2e_lib_server_state_create_denies_access_to_master_user() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -136,7 +136,7 @@ async fn e2e_lib_server_state_create_works() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -194,7 +194,7 @@ async fn e2e_lib_server_state_create_and_get_works() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -254,7 +254,7 @@ async fn e2e_lib_server_state_create_and_list_works() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,

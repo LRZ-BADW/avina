@@ -18,7 +18,7 @@ async fn e2e_lib_user_me_works() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,

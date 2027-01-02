@@ -26,7 +26,7 @@ async fn e2e_lib_normal_user_can_list_own_user() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -59,7 +59,7 @@ async fn e2e_lib_normal_user_cannot_use_user_list_filters() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -106,7 +106,7 @@ async fn e2e_lib_master_user_can_list_own_projects_users() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -150,7 +150,7 @@ async fn e2e_lib_admin_user_can_use_any_user_list_filters() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,

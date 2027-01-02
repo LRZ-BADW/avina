@@ -85,7 +85,7 @@ async fn e2e_lib_flavor_price_list() {
         .expect("Failed to setup test flavor group");
 
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -158,7 +158,7 @@ async fn e2e_lib_flavor_price_list_for_user_class() {
         .expect("Failed to setup test flavor group");
 
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -271,7 +271,7 @@ async fn e2e_lib_flavor_price_list_current() {
         .expect("Failed to setup test flavor group");
 
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -379,7 +379,7 @@ async fn e2e_lib_flavor_price_list_current_and_user_class() {
         .expect("Failed to setup test flavor group");
 
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,

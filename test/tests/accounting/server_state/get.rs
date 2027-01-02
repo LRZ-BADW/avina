@@ -36,7 +36,7 @@ async fn e2e_lib_normal_user_can_get_own_server_state() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -85,7 +85,7 @@ async fn e2e_lib_normal_user_cannot_get_other_server_state() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -135,7 +135,7 @@ async fn e2e_lib_master_user_can_get_own_projects_server_states() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -181,7 +181,7 @@ async fn e2e_lib_master_user_cannot_get_other_projects_server_states() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -238,7 +238,7 @@ async fn e2e_lib_admin_can_get_all_kinds_of_users() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,

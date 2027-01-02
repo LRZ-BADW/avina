@@ -19,7 +19,7 @@ async fn e2e_lib_project_list_returns_own_project() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -49,7 +49,7 @@ async fn e2e_lib_project_list_all_denies_access_to_normal_user() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -82,7 +82,7 @@ async fn e2e_lib_project_list_by_user_class_denies_access_to_normal_user() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -120,7 +120,7 @@ async fn e2e_lib_project_list_all_works() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -166,7 +166,7 @@ async fn e2e_lib_project_list_by_user_class_works() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,

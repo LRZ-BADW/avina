@@ -27,7 +27,7 @@ async fn e2e_lib_admin_can_get_own_project_budget() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -68,7 +68,7 @@ async fn e2e_lib_admin_can_get_other_project_budget() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -108,7 +108,7 @@ async fn e2e_lib_user_can_get_own_project_budget() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -153,7 +153,7 @@ async fn e2e_lib_user_cannot_get_other_project_budget() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -196,7 +196,7 @@ async fn e2e_lib_master_user_can_get_own_project_budget() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -241,7 +241,7 @@ async fn e2e_lib_master_user_cannot_get_other_project_budget() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,

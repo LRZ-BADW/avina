@@ -22,7 +22,7 @@ async fn e2e_lib_admin_can_get_user_budget_over_for_all() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -56,7 +56,7 @@ async fn e2e_lib_master_user_cannot_get_user_budget_over_for_all() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -94,7 +94,7 @@ async fn e2e_lib_master_user_can_get_own_project_budget_over_by_project() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -137,7 +137,7 @@ async fn e2e_lib_master_user_cannot_get_other_project_budget_over_by_project() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -186,7 +186,7 @@ async fn e2e_lib_master_user_cannot_get_other_project_budget_over_by_user() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -228,7 +228,7 @@ async fn e2e_lib_user_can_get_own_user_budget_over_by_budget() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -267,7 +267,7 @@ async fn e2e_lib_user_can_get_own_user_budget_over_by_user() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,

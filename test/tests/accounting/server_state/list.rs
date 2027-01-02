@@ -57,7 +57,7 @@ async fn e2e_lib_normal_user_can_list_own_server_states() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -131,7 +131,7 @@ async fn e2e_lib_normal_user_cannot_use_other_server_state_list_filters() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -191,7 +191,7 @@ async fn e2e_lib_master_user_cannot_use_other_server_state_all_filter() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -271,7 +271,7 @@ async fn e2e_lib_master_user_can_list_own_projects_and_users_server_states() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -358,7 +358,7 @@ async fn e2e_lib_master_user_cannot_list_other_projects_and_users_server_states(
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -448,7 +448,7 @@ async fn e2e_lib_server_state_list_server_filter_works_across_projects_for_admin
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -520,7 +520,7 @@ async fn e2e_lib_admin_user_can_use_any_user_list_filters() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -623,7 +623,7 @@ async fn e2e_lib_master_user_can_combine_server_state_list_filters() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
@@ -709,7 +709,7 @@ async fn e2e_lib_admin_user_can_combine_server_state_list_filters() {
 
     // arrange
     let client = Api::new(
-        format!("{}/api", &server.address),
+        format!("{}/api", server.address),
         Token::from_str(&token).unwrap(),
         None,
         None,
